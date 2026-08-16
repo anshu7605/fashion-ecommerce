@@ -1,0 +1,292 @@
+{
+  "users": [
+    {
+      "id": "USRsrcom9134488",
+      "name": "suchi",
+      "email": "anujit040@gmail.com",
+      "password": "123456",
+      "phone": "",
+      "createdAt": 1776836134488
+    },
+    {
+      "id": "USR87qacz979372",
+      "name": "anu",
+      "email": "priyanshurout565@gmail.com",
+      "password": "123456",
+      "phone": "",
+      "createdAt": 1776832979372
+    },
+    {
+      "id": "USRj7ijon835450",
+      "name": "Swagatika patra",
+      "email": "swagatiokapatra035@gmail.com",
+      "password": "swag14jan",
+      "createdAt": 1776359835450
+    },
+    {
+      "id": "USRvrwnai724438",
+      "name": "swagatika patra",
+      "email": "swagatikapatra035@gmail.com",
+      "password": "1234@1234",
+      "createdAt": 1776161724438
+    }
+  ],
+  "addresses": [
+    {
+      "id": "ADDRx0r485583338",
+      "userEmail": "anujit040@gmail.com",
+      "FirstName": "Priyanshu",
+      "LastName": "Rout",
+      "Phone": "08660307605",
+      "State": "Odisha",
+      "city": "Bhubaneswar",
+      "Town": "Bhubaneswar",
+      "Pincode": "751021",
+      "FullAddress": "Sailashree Vihar",
+      "LandMark": "",
+      "createdAt": 1776836583338
+    },
+    {
+      "id": "ADDRzfgext296648",
+      "userEmail": "swagatikapatra035@gmail.com",
+      "FirstName": "Swagatika",
+      "LastName": "Patra",
+      "Phone": "09337314109",
+      "State": "Odisha",
+      "city": "Rourkela",
+      "Town": "Rourkela",
+      "Pincode": "769003",
+      "FullAddress": "e/49 sector-18 rourkela-3",
+      "LandMark": "",
+      "createdAt": 1776807296648
+    },
+    {
+      "id": "ADDRfr9ym7783306",
+      "userEmail": "swagatikapatra035@gmail.com",
+      "FirstName": "Swagatika",
+      "LastName": "Patra",
+      "Phone": "09337314109",
+      "State": "Odisha",
+      "city": "Rourkela",
+      "Town": "Rourkela",
+      "Pincode": "769003",
+      "FullAddress": "E/49 Sector-18 Rourkela Sundargarh",
+      "LandMark": "",
+      "createdAt": 1776161783306
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORDtt7ww7604407",
+      "createdAt": 1776836604407,
+      "updatedAt": 1776836707360,
+      "status": "processing",
+      "userEmail": "anujit040@gmail.com",
+      "paymentMethod": "COD",
+      "paymentLabel": "Cash on Delivery",
+      "upiId": "",
+      "upiApp": "",
+      "bank": "",
+      "address": {
+        "FirstName": "Priyanshu",
+        "LastName": "Rout",
+        "Phone": "08660307605",
+        "State": "Odisha",
+        "city": "Bhubaneswar",
+        "Town": "Bhubaneswar",
+        "Pincode": "751021",
+        "FullAddress": "Sailashree Vihar",
+        "LandMark": ""
+      },
+      "items": [
+        {
+          "id": 6,
+          "name": "The Label Edit Luxe Air 1.6 Men Maroon Relaxed Peached Jeans",
+          "price": 1074,
+          "quantity": 2,
+          "img": "https://images.unsplash.com/photo-1602293589930-45aad59ba3ab?auto=format&fit=crop&crop=focalpoint&w=1200&h=1500&fp-x=0.5&fp-y=0.48&q=86",
+          "size": "S"
+        }
+      ],
+      "subtotal": 2148,
+      "discount": 150,
+      "shipping": 0,
+      "codCharge": 15,
+      "total": 2013
+    },
+    {
+      "id": "ORD9d0sze132538",
+      "createdAt": 1776833132538,
+      "updatedAt": 1776833132538,
+      "status": "unpaid",
+      "userEmail": "priyanshurout565@gmail.com",
+      "paymentMethod": "COD",
+      "paymentLabel": "Cash on Delivery",
+      "upiId": "",
+      "upiApp": "",
+      "bank": "",
+      "address": {
+        "FirstName": "PRIYANSHU",
+        "LastName": "ROUT",
+        "Phone": "08660307605",
+        "State": "ODISHA",
+        "city": "BHADRAK",
+        "Town": "BHADRAK",
+        "Pincode": "756114",
+        "FullAddress": "Narasingh pur\nRamachandra pur, Bonth",
+        "LandMark": ""
+      },
+      "items": [
+        {
+          "id": 2,
+          "name": "Men hoodie 2",
+          "price": 774,
+          "quantity": 1,
+          "img": "https://i.pinimg.com/736x/14/c7/b9/14c7b992c4c05644d698155dc7dcb549.jpg"
+        }
+      ],
+      "subtotal": 774,
+      "discount": 0,
+      "shipping": 99,
+      "codCharge": 15,
+      "total": 888
+    },
+    {
+      "id": "ORD5bdevi789737",
+      "createdAt": 1776161789737,
+      "updatedAt": 1776161789737,
+      "status": "unpaid",
+      "userEmail": "swagatikapatra035@gmail.com",
+      "paymentMethod": "COD",
+      "paymentLabel": "Cash on Delivery",
+      "upiId": "",
+      "upiApp": "",
+      "bank": "",
+      "address": {
+        "FirstName": "Swagatika",
+        "LastName": "Patra",
+        "Phone": "09337314109",
+        "State": "Odisha",
+        "city": "Rourkela",
+        "Town": "Rourkela",
+        "Pincode": "769003",
+        "FullAddress": "E/49 Sector-18 Rourkela Sundargarh",
+        "LandMark": ""
+      },
+      "items": [
+        {
+          "id": 2,
+          "name": "Premium Maroon Bodycone Dress",
+          "price": 1499,
+          "quantity": 1,
+          "img": "https://i.pinimg.com/736x/89/03/0c/89030c58b5c05072239ab7946551a3a3.jpg"
+        },
+        {
+          "id": 20,
+          "name": "Men Shoes",
+          "price": 1499,
+          "quantity": 1,
+          "img": "https://i.pinimg.com/1200x/14/24/2c/14242ce3d9ce85e67a96d9ca5fe75a7d.jpg"
+        },
+        {
+          "id": 1,
+          "name": "Men t-shirt 1",
+          "price": 699,
+          "quantity": 1,
+          "img": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1200&q=80",
+          "size": "M"
+        },
+        {
+          "id": 1002,
+          "name": "Women gown 2",
+          "price": 824,
+          "quantity": 1,
+          "img": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80",
+          "size": "M"
+        }
+      ],
+      "subtotal": 4521,
+      "discount": 300,
+      "shipping": 0,
+      "codCharge": 15,
+      "total": 4236
+    },
+    {
+      "id": "ORDma1n7d036901",
+      "createdAt": 1776161036901,
+      "updatedAt": 1776161036901,
+      "status": "unpaid",
+      "userEmail": "swagatikapatra035@gmail.com",
+      "paymentMethod": "COD",
+      "paymentLabel": "Cash on Delivery",
+      "upiId": "",
+      "upiApp": "",
+      "bank": "",
+      "address": {
+        "FirstName": "Swagatika",
+        "LastName": "Patra",
+        "Phone": "93373144109",
+        "State": "odisha",
+        "city": "Rourkela",
+        "Town": "",
+        "Pincode": "769003",
+        "FullAddress": "E/49 sector-18 rourkela-3 ",
+        "LandMark": "near sai temple"
+      },
+      "items": [
+        {
+          "id": 2002,
+          "name": "Kids frock 2",
+          "price": 474,
+          "quantity": 1,
+          "img": "https://images.unsplash.com/photo-1519457431-44ccd64a579b?auto=format&fit=crop&w=1200&q=80",
+          "size": "M"
+        }
+      ],
+      "subtotal": 474,
+      "discount": 0,
+      "shipping": 99,
+      "codCharge": 15,
+      "total": 588
+    }
+  ],
+  "wallet": {},
+  "supportTickets": [],
+  "otpSessions": [
+    {
+      "sessionId": "OTPcb2gxx120824",
+      "email": "anujit040@gmail.com",
+      "phone": null,
+      "purpose": "signup",
+      "emailOtp": "339107",
+      "phoneOtp": null,
+      "createdAt": 1776836123528,
+      "expiresAt": 1776836420824,
+      "verified": true,
+      "verifiedAt": 1776836134471
+    },
+    {
+      "sessionId": "OTPtjjyai074699",
+      "email": "priyanshurout565@gmail.com",
+      "phone": null,
+      "purpose": "signup",
+      "emailOtp": "527687",
+      "phoneOtp": null,
+      "createdAt": 1776836077890,
+      "expiresAt": 1776836374699,
+      "verified": true,
+      "verifiedAt": 1776836091550
+    },
+    {
+      "sessionId": "OTPmncwlw028186",
+      "email": "routanshu084@gmail.com",
+      "phone": null,
+      "purpose": "signup",
+      "emailOtp": "307261",
+      "phoneOtp": null,
+      "createdAt": 1776836031213,
+      "expiresAt": 1776836328186,
+      "verified": false
+    }
+  ]
+}
